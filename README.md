@@ -22,7 +22,7 @@
 | 언어 | 한국어 |
 | 연령 등급 | 9+ (만화풍으로 부딪치는 장면이 있음) |
 | 판매 지역 | 대한민국 |
-| 운영자 | Busan Computer Science High School |
+| 운영자 | App Store: Busan Computer Science High School, Google Play: Lim Byoungjun |
 
 App Store 출시를 준비하고 있습니다. 공개되면 이곳에 내려받기 주소를 올립니다.
 
